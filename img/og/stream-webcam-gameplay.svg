@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#161413" />
+      <stop offset="0.5" stop-color="#000000" />
+      <stop offset="1" stop-color="#161413" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EE6018" />
+      <stop offset="1" stop-color="#F0A330" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(/asterlai-site-pages/#bgGrad))" />
+  <!-- Webcam circle on top -->
+  <circle cx="240" cy="180" r="80" fill="#EE6018" />
+  <!-- Gameplay area below -->
+  <rect x="200" y="280" width="800" height="350" fill="#161413" rx="8" />
+  <!-- Freeze frame indicator -->
+  <rect x="300" y="320" width="200" height="100" fill="#F0A330" rx="4" />
+  <!-- Banner -->
+  <rect x="200" y="560" width="800" height="70" fill="#342F2D" rx="4" />
+  <!-- Text -->
+  <text x="600" y="200" font-family="'Geist', system-ui" font-size="48" font-weight="300" fill="#FFFFFF" text-anchor="middle" letter-spacing="-0.01em">Streams</text>
+  <text x="600" y="450" font-family="'Geist', system-ui" font-size="24" font-weight="300" fill="#9B8E87" text-anchor="middle">Webcam + Gameplay</text>
+  <text x="600" y="590" font-family="'Geist Mono', monospace" font-size="14" fill="#948781" text-anchor="middle">1200×630</text>
+</svg>

@@ -1,0 +1,160 @@
+<svg viewBox="0 0 1672 941" xmlns="http://www.w3.org/2000/svg" width="1672" height="941">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1672" y2="941" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#080a2b" />
+      <stop offset="0.48" stop-color="#070a26" />
+      <stop offset="1" stop-color="#091137" />
+    </linearGradient>
+    <linearGradient id="violet-sweep" x1="0" y1="0" x2="480" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a34dff" />
+      <stop offset="0.48" stop-color="#6425e9" />
+      <stop offset="1" stop-color="#3018a2" />
+    </linearGradient>
+    <linearGradient id="cyan-sweep" x1="1120" y1="72" x2="1642" y2="343" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#123a83" />
+      <stop offset="0.56" stop-color="#0874b9" />
+      <stop offset="1" stop-color="#13d9f4" />
+    </linearGradient>
+    <linearGradient id="bottom-violet" x1="0" y1="556" x2="522" y2="920" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#25116a" />
+      <stop offset="0.52" stop-color="#632af2" />
+      <stop offset="1" stop-color="#1e176c" />
+    </linearGradient>
+    <linearGradient id="bottom-cyan" x1="1316" y1="899" x2="1672" y2="638" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#087acb" />
+      <stop offset="0.55" stop-color="#0aaee8" />
+      <stop offset="1" stop-color="#10e3f2" />
+    </linearGradient>
+    <linearGradient id="logo-grad" x1="231" y1="253" x2="490" y2="457" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a454ff" />
+      <stop offset="0.48" stop-color="#752dff" />
+      <stop offset="0.76" stop-color="#398cff" />
+      <stop offset="1" stop-color="#11d9eb" />
+    </linearGradient>
+    <linearGradient id="bars-grad" x1="184" y1="0" x2="1552" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4832d8" />
+      <stop offset="0.18" stop-color="#15c9f4" />
+      <stop offset="0.34" stop-color="#773df1" />
+      <stop offset="0.58" stop-color="#08cbe9" />
+      <stop offset="0.76" stop-color="#7739ee" />
+      <stop offset="0.9" stop-color="#12bdea" />
+      <stop offset="1" stop-color="#3127a6" />
+    </linearGradient>
+    <linearGradient id="timeline-grad" x1="210" y1="0" x2="1420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8745ff" />
+      <stop offset="0.47" stop-color="#d09dff" />
+      <stop offset="0.51" stop-color="#fff" />
+      <stop offset="0.72" stop-color="#6534e8" />
+      <stop offset="1" stop-color="#2546d2" />
+    </linearGradient>
+    <linearGradient id="clip-violet" x1="235" y1="0" x2="395" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#883cff" />
+      <stop offset="1" stop-color="#6731e9" />
+    </linearGradient>
+    <linearGradient id="clip-cyan" x1="526" y1="0" x2="747" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#338eff" />
+      <stop offset="1" stop-color="#16d2ee" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1672" height="941" fill="url(/asterlai-site-pages/#bg-grad))" />
+  <path d="M0 0H228C150 82 74 166 0 248Z" fill="#a34aff" />
+  <path d="M228 0H604C422 102 179 218 0 346V248C74 166 150 82 228 0Z" fill="url(/asterlai-site-pages/#violet-sweep))" />
+  <path d="M604 0H1672V70C1500 194 1316 294 1151 356C1097 292 1018 251 909 232C808 214 685 229 578 260C771 151 1000 42 1120 0Z" fill="url(/asterlai-site-pages/#cyan-sweep))" opacity="0.9" />
+  <path d="M0 666C129 592 258 556 376 545C507 533 612 563 727 622C820 670 920 703 1053 697C895 742 755 760 614 748C394 730 219 761 0 860Z" fill="url(/asterlai-site-pages/#bottom-violet))" opacity="0.66" />
+  <path d="M0 765C153 689 300 663 430 677C552 691 635 749 732 779C585 766 453 777 311 819C194 853 95 907 0 941Z" fill="#17185a" opacity="0.48" />
+  <path d="M1672 657V941H1337C1444 874 1538 778 1672 657Z" fill="url(/asterlai-site-pages/#bottom-cyan))" />
+  <path d="M1672 812V941H1545C1594 896 1632 855 1672 812Z" fill="#15d9f0" opacity="0.72" />
+  <path d="M1204 941C1373 831 1514 701 1672 615V657C1538 778 1444 874 1337 941Z" fill="#0a5ea8" opacity="0.4" />
+
+  <path d="M371 214C389 213 404 222 416 242L503 394C516 416 508 440 489 451C482 455 473 458 464 458H329C326 458 325 455 328 453L464 374C477 367 477 352 468 341L389 305C375 296 359 299 352 313L303 446C295 464 276 471 257 466C231 460 221 436 232 414L333 240C342 222 355 214 371 214Z" fill="url(/asterlai-site-pages/#logo-grad))" fill-rule="evenodd" />
+  <path d="M376 301C384 299 392 303 400 307L465 344C478 351 477 367 465 374L332 453C325 457 323 453 327 443L353 316C357 306 365 302 376 301Z" fill="#080b2c" />
+  <path d="M376 333C376 327 380 325 385 328L433 356C439 359 439 364 433 368L385 396C380 399 376 397 376 391Z" fill="#fff" />
+
+  <rect x="558" y="239" width="7" height="172" rx="3.5" fill="#7756ff" />
+  <text x="608" y="402" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="226" font-weight="700" letter-spacing="-8">Asterlai</text>
+  <text x="563" y="489" fill="#f8f7ff" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700">Контент-завод коротких видео /</text>
+  <text x="563" y="548" fill="#b8b4ed" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="400">Content factory for short vertical video</text>
+
+  <g fill="url(/asterlai-site-pages/#bars-grad))" opacity="0.96">
+    <rect x="184" y="695" width="13" height="12" rx="6" />
+    <rect x="207" y="694" width="13" height="13" rx="6" />
+    <rect x="230" y="692" width="13" height="15" rx="6" />
+    <rect x="253" y="684" width="13" height="23" rx="6" />
+    <rect x="276" y="673" width="13" height="34" rx="6" />
+    <rect x="299" y="663" width="13" height="44" rx="6" />
+    <rect x="322" y="669" width="14" height="38" rx="7" />
+    <rect x="345" y="657" width="14" height="50" rx="7" />
+    <rect x="368" y="634" width="14" height="73" rx="7" />
+    <rect x="391" y="617" width="14" height="90" rx="7" />
+    <rect x="414" y="627" width="14" height="80" rx="7" />
+    <rect x="437" y="650" width="14" height="57" rx="7" />
+    <rect x="460" y="669" width="14" height="38" rx="7" />
+    <rect x="483" y="668" width="14" height="39" rx="7" />
+    <rect x="506" y="658" width="14" height="49" rx="7" />
+    <rect x="529" y="669" width="14" height="38" rx="7" />
+    <rect x="552" y="680" width="14" height="27" rx="7" />
+    <rect x="575" y="687" width="14" height="20" rx="7" />
+    <rect x="598" y="692" width="14" height="15" rx="7" />
+    <rect x="621" y="691" width="14" height="16" rx="7" />
+    <rect x="644" y="687" width="14" height="20" rx="7" />
+    <rect x="667" y="682" width="14" height="25" rx="7" />
+    <rect x="690" y="674" width="14" height="33" rx="7" />
+    <rect x="713" y="663" width="14" height="44" rx="7" />
+    <rect x="736" y="654" width="14" height="53" rx="7" />
+    <rect x="759" y="662" width="14" height="45" rx="7" />
+    <rect x="782" y="670" width="14" height="37" rx="7" />
+    <rect x="805" y="679" width="14" height="28" rx="7" />
+    <rect x="828" y="673" width="14" height="34" rx="7" />
+    <rect x="851" y="665" width="14" height="42" rx="7" />
+    <rect x="874" y="672" width="14" height="35" rx="7" />
+    <rect x="897" y="679" width="14" height="28" rx="7" />
+    <rect x="920" y="673" width="14" height="34" rx="7" />
+    <rect x="943" y="661" width="14" height="46" rx="7" />
+    <rect x="966" y="644" width="14" height="63" rx="7" />
+    <rect x="989" y="631" width="14" height="76" rx="7" />
+    <rect x="1012" y="637" width="14" height="70" rx="7" />
+    <rect x="1035" y="650" width="14" height="57" rx="7" />
+    <rect x="1058" y="663" width="14" height="44" rx="7" />
+    <rect x="1081" y="674" width="14" height="33" rx="7" />
+    <rect x="1104" y="676" width="14" height="31" rx="7" />
+    <rect x="1127" y="676" width="14" height="31" rx="7" />
+    <rect x="1150" y="666" width="14" height="41" rx="7" />
+    <rect x="1173" y="654" width="14" height="53" rx="7" />
+    <rect x="1196" y="660" width="14" height="47" rx="7" />
+    <rect x="1219" y="667" width="14" height="40" rx="7" />
+    <rect x="1242" y="674" width="14" height="33" rx="7" />
+    <rect x="1265" y="676" width="14" height="31" rx="7" />
+    <rect x="1288" y="669" width="14" height="38" rx="7" />
+    <rect x="1311" y="674" width="14" height="33" rx="7" />
+    <rect x="1334" y="659" width="14" height="48" rx="7" />
+    <rect x="1357" y="642" width="14" height="65" rx="7" />
+    <rect x="1380" y="627" width="14" height="80" rx="7" />
+    <rect x="1403" y="637" width="14" height="70" rx="7" />
+    <rect x="1426" y="655" width="14" height="52" rx="7" />
+    <rect x="1449" y="667" width="14" height="40" rx="7" />
+    <rect x="1472" y="677" width="14" height="30" rx="7" />
+    <rect x="1495" y="683" width="14" height="24" rx="7" />
+    <rect x="1518" y="689" width="13" height="18" rx="6" />
+    <rect x="1541" y="694" width="13" height="13" rx="6" />
+  </g>
+
+  <line x1="392" y1="761" x2="1430" y2="761" stroke="#5d47d8" stroke-width="5" opacity="0.72" />
+  <rect x="235" y="738" width="160" height="43" rx="12" fill="url(/asterlai-site-pages/#clip-violet))" />
+  <rect x="526" y="738" width="221" height="43" rx="12" fill="url(/asterlai-site-pages/#clip-cyan))" />
+  <rect x="861" y="738" width="204" height="43" rx="12" fill="url(/asterlai-site-pages/#clip-violet))" />
+  <rect x="1104" y="738" width="155" height="43" rx="12" fill="url(/asterlai-site-pages/#clip-cyan))" />
+  <rect x="1429" y="738" width="62" height="43" rx="12" fill="#3823a8" />
+
+  <line x1="210" y1="808" x2="1420" y2="808" stroke="url(/asterlai-site-pages/#timeline-grad))" stroke-width="6" stroke-linecap="round" />
+  <line x1="211" y1="798" x2="211" y2="819" stroke="#b08aff" stroke-width="4" />
+  <line x1="519" y1="798" x2="519" y2="819" stroke="#b08aff" stroke-width="4" />
+  <line x1="1119" y1="798" x2="1119" y2="819" stroke="#a27cff" stroke-width="4" />
+  <line x1="1419" y1="798" x2="1419" y2="819" stroke="#8f75ff" stroke-width="4" />
+  <circle cx="805" cy="808" r="10" fill="#fff" />
+  <text x="191" y="856" fill="#c5c2ed" font-family="Arial, Helvetica, sans-serif" font-size="26">0:00</text>
+  <text x="490" y="856" fill="#b5b1e4" font-family="Arial, Helvetica, sans-serif" font-size="26">0:15</text>
+  <text x="804" y="856" fill="#c5c2ed" font-family="Arial, Helvetica, sans-serif" font-size="26">0:30</text>
+  <text x="1098" y="856" fill="#c5c2ed" font-family="Arial, Helvetica, sans-serif" font-size="26">0:45</text>
+  <text x="1389" y="856" fill="#dceaff" font-family="Arial, Helvetica, sans-serif" font-size="26">1:00</text>
+</svg>

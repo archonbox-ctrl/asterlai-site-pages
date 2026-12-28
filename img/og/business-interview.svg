@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#161413" />
+      <stop offset="0.5" stop-color="#000000" />
+      <stop offset="1" stop-color="#161413" />
+    </linearGradient>
+    <linearGradient id="stickerGrad" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EE6018" />
+      <stop offset="1" stop-color="#F0A330" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(/asterlai-site-pages/#bgGrad))" />
+  <!-- Interview frame -->
+  <rect x="200" y="120" width="800" height="400" fill="#161413" rx="8" />
+  <!-- Corner sticker -->
+  <rect x="940" y="180" width="220" height="120" fill="url(/asterlai-site-pages/#stickerGrad))" rx="4" />
+  <!-- Banner -->
+  <rect x="200" y="560" width="800" height="70" fill="#342F2D" rx="4" />
+  <!-- Text -->
+  <text x="600" y="220" font-family="'Geist', system-ui" font-size="48" font-weight="300" fill="#FFFFFF" text-anchor="middle" letter-spacing="-0.01em">Бизнес-интервью</text>
+  <text x="600" y="450" font-family="'Geist', system-ui" font-size="24" font-weight="300" fill="#9B8E87" text-anchor="middle">Субтитры + баннер компании + залипалка</text>
+  <text x="600" y="590" font-family="'Geist Mono', monospace" font-size="14" fill="#948781" text-anchor="middle">B2B оформление</text>
+</svg>
