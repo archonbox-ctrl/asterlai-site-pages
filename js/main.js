@@ -259,6 +259,20 @@ function initGoalTracking() {
   document.addEventListener('click', (event) => {
     const phone = event.target.closest('a[href^="tel:"]');
     if (phone) reachGoal('phone_click');
+
+    // CTA-клики: любая кнопка или ссылка-кнопка. Метка — её текст, чтобы в
+    // отчёте было видно, какой именно призыв сработал.
+    const cta = event.target.closest('a.btn, button.btn');
+    if (cta) {
+      reachGoal('cta_click', {
+        label: (cta.textContent || '').trim().slice(0, 60),
+        target: cta.getAttribute('href') || '',
+      });
+    }
+
+    // Переход в мессенджер/внешний контакт.
+    const out = event.target.closest('a[href^="https://t.me/"], a[href^="https://wa.me/"]');
+    if (out) reachGoal('messenger_click', { target: out.getAttribute('href') || '' });
   });
 
   document.addEventListener('vin:checked', (event) => {
@@ -267,6 +281,17 @@ function initGoalTracking() {
 
   document.addEventListener('quiz:complete', (event) => {
     reachGoal('quiz_complete', { choice: event.detail?.choice || 'unknown' });
+  });
+
+  // События формы заявки шлёт сам initLeadForm — здесь только слушаем.
+  document.addEventListener('lead:submit', (event) => {
+    reachGoal('lead_submit', { mode: event.detail?.mode || 'unknown' });
+  });
+  document.addEventListener('lead:error', (event) => {
+    reachGoal('lead_error', { field: event.detail?.field || 'unknown' });
+  });
+  document.addEventListener('faq:search', (event) => {
+    reachGoal('faq_search', { query: event.detail?.query || '' });
   });
 }
 
@@ -291,6 +316,60 @@ function initLeadForm() {
     if (kind) status.classList.add(kind);
   };
 
+  // Поле-уровень: помечаем невалидное поле для скринридера и снимаем метку
+  // при первом же вводе, чтобы сообщение не «залипало».
+  const mark = (input, invalid) => {
+    if (!input) return;
+    if (invalid) input.setAttribute('aria-invalid', 'true');
+    else input.removeAttribute('aria-invalid');
+  };
+  form.querySelectorAll('input').forEach((input) => {
+    input.addEventListener('input', () => mark(input, false));
+    input.addEventListener('change', () => mark(input, false));
+  });
+
+  /**
+   * Проверяем поля по отдельности: так пользователь видит, что именно не так,
+   * а фокус уходит в первое проблемное поле. Возвращаем объект значений или null.
+   */
+  const validate = (data) => {
+    const name = (data.get('name') || '').trim();
+    const phoneRaw = (data.get('phone') || '').trim();
+    const phone = digits(phoneRaw);
+    const consent = data.get('consent');
+    const nameInput = form.querySelector('[name="name"]');
+    const phoneInput = form.querySelector('[name="phone"]');
+    const consentInput = form.querySelector('[name="consent"]');
+
+    // Имя: минимум 2 символа и хотя бы одна буква (цифры и мусор не считаем).
+    if (name.length < 2 || !/\p{L}/u.test(name)) {
+      mark(nameInput, true);
+      say(form.dataset.msgName || 'Проверьте имя.', 'error');
+      if (nameInput) nameInput.focus();
+      form.dispatchEvent(new CustomEvent('lead:error', { detail: { field: 'name' }, bubbles: true }));
+      return null;
+    }
+    // Телефон: 10–15 цифр, знаки +, скобки и пробелы допустимы.
+    if (phone.length < 10 || phone.length > 15) {
+      mark(phoneInput, true);
+      say(form.dataset.msgPhone || 'Проверьте телефон.', 'error');
+      if (phoneInput) phoneInput.focus();
+      form.dispatchEvent(new CustomEvent('lead:error', { detail: { field: 'phone' }, bubbles: true }));
+      return null;
+    }
+    if (!consent) {
+      mark(consentInput, true);
+      say(form.dataset.msgConsent || 'Нужно согласие на обработку данных.', 'error');
+      if (consentInput) consentInput.focus();
+      form.dispatchEvent(new CustomEvent('lead:error', { detail: { field: 'consent' }, bubbles: true }));
+      return null;
+    }
+    mark(nameInput, false);
+    mark(phoneInput, false);
+    mark(consentInput, false);
+    return { name, phone, comment: (data.get('comment') || '').trim() };
+  };
+
   form.addEventListener('submit', async (event) => {
     event.preventDefault();
     const data = new FormData(form);
@@ -299,19 +378,10 @@ function initLeadForm() {
     // чтобы не подсказывать боту, что его поймали.
     if ((data.get('company') || '').trim() !== '') return;
 
-    const name = (data.get('name') || '').trim();
-    const phone = digits(data.get('phone'));
-    const consent = data.get('consent');
-
     mood('');
-    if (name.length < 2 || phone.length < 10) {
-      say(form.dataset.msgError || 'Проверьте имя и телефон.', 'error');
-      return;
-    }
-    if (!consent) {
-      say(form.dataset.msgError || 'Нужно согласие на обработку данных.', 'error');
-      return;
-    }
+    const checked = validate(data);
+    if (!checked) return;
+    const { name, phone } = checked;
 
     const payload = {
       name,
@@ -328,18 +398,21 @@ function initLeadForm() {
     // не покидает браузер, но пользователь получает понятный ответ.
     if (!endpoint) {
       console.info('Демо-режим формы, заявка не отправлена:', payload);
+      form.dispatchEvent(new CustomEvent('lead:submit', { detail: { mode: 'demo' }, bubbles: true }));
       say(form.dataset.msgOk || 'Сайт в тестовом режиме, заявка не отправлена.', 'warn');
       mood('stall');
       return;
     }
 
     try {
+      form.dispatchEvent(new CustomEvent('lead:submit', { detail: { mode: 'send' }, bubbles: true }));
       const response = await fetch(endpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
       });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      form.dispatchEvent(new CustomEvent('lead:submit', { detail: { mode: 'send' }, bubbles: true }));
       say(form.dataset.msgOk || 'Спасибо! Заявка принята.', 'ok');
       mood('sent');
       form.reset();
@@ -693,7 +766,15 @@ function initFaqSearch() {
     if (clearBtn) clearBtn.hidden = !active;
   };
 
-  input.addEventListener('input', paint);
+  input.addEventListener('input', () => {
+    paint();
+    // Событие для аналитики: не чаще одного раза на запрос (debounce 600 мс).
+    clearTimeout(form._faqTimer);
+    form._faqTimer = setTimeout(() => {
+      const q = input.value.trim();
+      if (q) form.dispatchEvent(new CustomEvent('faq:search', { detail: { query: q.slice(0, 80) }, bubbles: true }));
+    }, 600);
+  });
   input.addEventListener('search', paint);
   input.addEventListener('keydown', (event) => {
     if (event.key === 'Escape' && input.value !== '') {
