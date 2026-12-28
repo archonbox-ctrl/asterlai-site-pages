@@ -33,11 +33,11 @@
   <link rel="apple-touch-icon" href="/asterlai-site-pages/img/icon-192.png">
   <link rel="stylesheet" href="/asterlai-site-pages/css/fonts.css">
   <link rel="stylesheet" href="/asterlai-site-pages/css/style.css">
-  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Organization","areaServed":["Россия","СНГ"],"logo":"https://archonbox-ctrl.github.io/asterlai-site-pages/img/logo.svg","name":"Asterlai","telephone":"","url":"https://archonbox-ctrl.github.io"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes, if you have more than one source; otherwise you cannot compare accounts."},"name":"Do I need UTM?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Use profile links and bots instead of description links; keep wording calm."},"name":"What if a platform blocks links?"}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/asterlai-site-pages/en/","name":"Home","position":1},{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/asterlai-site-pages/en/traffic/","name":"Traffic redirection (EN)","position":2}]}]</script>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Organization","areaServed":["Россия","СНГ"],"logo":"https://archonbox-ctrl.github.io/asterlai-site-pages/img/logo.svg","name":"Asterlai","telephone":"","url":"https://archonbox-ctrl.github.io"},{"@context":"https://schema.org","@id":"https://archonbox-ctrl.github.io/asterlai-site-pages/en/traffic/#faq","@type":"FAQPage","inLanguage":"en-US","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes, if you have more than one source; otherwise you cannot compare accounts."},"name":"Do I need UTM?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Use profile links and bots instead of description links; keep wording calm."},"name":"What if a platform blocks links?"}],"url":"https://archonbox-ctrl.github.io/asterlai-site-pages/en/traffic/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/asterlai-site-pages/en/","name":"Home","position":1},{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/asterlai-site-pages/en/traffic/","name":"Traffic redirection (EN)","position":2}]}]</script>
   <script>(function(d){d.classList.add('js')})(document.documentElement)</script>
   
 </head>
-<body class="page-traffic">
+<body class="page-traffic" data-district="traffic">
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="hud-head" data-header>
@@ -194,6 +194,30 @@
 
   </main>
 
+  <aside class="shift-hud" data-shift-hud aria-label="Night shift">
+    <div class="shift-hud-row">
+      <span class="shift-progress" data-shift-progress>Shift · 0/7 · cassettes 0/5</span>
+      <div class="shift-bar" aria-hidden="true"><i data-shift-bar></i></div>
+      <a class="shift-link" href="/asterlai-site-pages/en/map/">Map</a>
+      <button class="shift-close-btn" type="button" data-shift-close hidden>Close shift</button>
+      <button class="shift-reset" type="button" data-shift-reset hidden>Reset shift</button>
+    </div>
+    <div class="shift-toasts" data-shift-toasts aria-live="polite" role="status"></div>
+  </aside>
+
+  <div class="shift-modal" data-shift-modal hidden role="dialog" aria-modal="true" aria-labelledby="shift-modal-title">
+    <div class="shift-modal-card">
+      <h2 id="shift-modal-title">Shift closed</h2>
+      <p class="shift-modal-text">Shift closed — all districts done!</p>
+      <h3>Trophies:</h3>
+      <ul class="shift-trophies" data-shift-trophies></ul>
+      <div class="actions">
+        <a class="btn" href="/asterlai-site-pages/en/demo/" data-shift-modal-cta>See demo →</a>
+        <button class="btn btn-ghost" type="button" data-shift-modal-close>Close</button>
+      </div>
+    </div>
+  </div>
+
   <footer class="foot">
     <div class="foot-city" aria-hidden="true">
       <svg viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax slice" focusable="false">
@@ -249,6 +273,7 @@
           <li><a href="/asterlai-site-pages/vs-saas/">Сравнение</a></li>
           <li><a href="/asterlai-site-pages/contacts/">Контакты</a></li>
           <li><a href="/asterlai-site-pages/privacy/">Политика</a></li>
+          <li><a href="/asterlai-site-pages/en/map/">Map</a></li>
         </ul>
       </div>
     </div>
@@ -263,7 +288,10 @@
     <a class="btn" href="#zayavka">Demo</a>
   </nav>
 
-  <script src="/asterlai-site-pages/js/main.js" defer></script>
+  <script type="application/json" id="shift-config">
+{"shift":{"badge_close":"Shift closed","badge_first":"First frame","cassette_btn":"📼 VHS cassette","cassette_found":"Cassette found","cassette_label":"Cassette (found: {cassette}/5)","close":"Close shift","map_link":"Map","modal_close":"Close","modal_cta":"See demo →","modal_title":"Shift closed","modal_trophies":"Trophies:","progress":"Shift · {visited}/7 · cassettes {cassette}/5","reset":"Reset shift","title":"Night shift","toast_badge":"Badge \"{badge}\" earned.","toast_cassette":"Cassette found ({cassette}/5).","toast_complete":"Shift closed — all districts done!","toast_reset":"Shift reset.","toast_start":"Shift started — Rocco cuts clips since 3 a.m.","toast_visit":"{name} unlocked — badge \"{badge}\"."},"shift_districts":[{"cta":"Open","href":"/en/formats/","key":"formats","lore":"8 formats 1080×1920 — clip from stream to feed.","name":"Formats Boulevard","no":"01"},{"cta":"Open","href":"/en/warmup/","key":"warmup","lore":"Account warmup 09:00–23:00, never overlapping publishing slots.","name":"Radio Tower","no":"02"},{"cta":"Open","href":"/en/posting/","key":"posting","lore":"Publishing queue, slots and platform quotas.","name":"Port","no":"03"},{"cta":"Open","href":"/en/how/","key":"how","lore":"How the system works — source, cut, format.","name":"Rocco's Garage","no":"04"},{"cta":"Open","href":"/en/demo/","key":"demo","lore":"Demo in 30 minutes — your source → clip.","name":"Clip Alley","no":"05"},{"cta":"Open","href":"/en/community/","key":"community","lore":"Channels and community.","name":"Club","no":"06"},{"cta":"Open","href":"/en/traffic/","key":"traffic","lore":"Traffic transfer between platforms.","name":"Shore","no":"07"}],"rocco_lines":["«Night shift begins. What are we cutting? I will pick a format.»","«Half the city behind. Two or three more districts and we are done.»","«All seven districts done. Close the shift — grab the trophies and check the demo.»"]}
+</script>
+  <script src="/asterlai-site-pages/js/shift.js" defer></script>
   <script src="/asterlai-site-pages/js/motion.js" defer></script>
   
 </body>

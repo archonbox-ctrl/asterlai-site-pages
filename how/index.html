@@ -37,7 +37,7 @@
   <script>(function(d){d.classList.add('js')})(document.documentElement)</script>
   
 </head>
-<body class="page-how">
+<body class="page-how" data-district="how">
   <a class="skip" href="#main">Перейти к контенту</a>
 
   <header class="hud-head" data-header>
@@ -124,6 +124,30 @@
 
   </main>
 
+  <aside class="shift-hud" data-shift-hud aria-label="Ночная смена">
+    <div class="shift-hud-row">
+      <span class="shift-progress" data-shift-progress>Смена · 0/7 · кассеты 0/5</span>
+      <div class="shift-bar" aria-hidden="true"><i data-shift-bar></i></div>
+      <a class="shift-link" href="/asterlai-site-pages/map/">Карта</a>
+      <button class="shift-close-btn" type="button" data-shift-close hidden>Закрыть смену</button>
+      <button class="shift-reset" type="button" data-shift-reset hidden>Сбросить смену</button>
+    </div>
+    <div class="shift-toasts" data-shift-toasts aria-live="polite" role="status"></div>
+  </aside>
+
+  <div class="shift-modal" data-shift-modal hidden role="dialog" aria-modal="true" aria-labelledby="shift-modal-title">
+    <div class="shift-modal-card">
+      <h2 id="shift-modal-title">Смена закрыта</h2>
+      <p class="shift-modal-text">Смена закрыта — все районы пройдены!</p>
+      <h3>Трофеи:</h3>
+      <ul class="shift-trophies" data-shift-trophies></ul>
+      <div class="actions">
+        <a class="btn" href="/asterlai-site-pages/demo/" data-shift-modal-cta>Посмотреть демо →</a>
+        <button class="btn btn-ghost" type="button" data-shift-modal-close>Закрыть</button>
+      </div>
+    </div>
+  </div>
+
   <footer class="foot">
     <div class="foot-city" aria-hidden="true">
       <svg viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax slice" focusable="false">
@@ -179,6 +203,7 @@
           <li><a href="/asterlai-site-pages/vs-saas/">Сравнение</a></li>
           <li><a href="/asterlai-site-pages/contacts/">Контакты</a></li>
           <li><a href="/asterlai-site-pages/privacy/">Политика</a></li>
+          <li><a href="/asterlai-site-pages/map/">Карта</a></li>
         </ul>
       </div>
     </div>
@@ -193,7 +218,10 @@
     <a class="btn" href="#zayavka">Демо</a>
   </nav>
 
-  <script src="/asterlai-site-pages/js/main.js" defer></script>
+  <script type="application/json" id="shift-config">
+{"shift":{"badge_close":"Смена закрыта","badge_first":"Первый кадр","cassette_btn":"📼 VHS-кассета","cassette_found":"Кассета найдена","cassette_label":"Кассета (найдено: {cassette}/5)","close":"Закрыть смену","map_link":"Карта","modal_close":"Закрыть","modal_cta":"Посмотреть демо →","modal_title":"Смена закрыта","modal_trophies":"Трофеи:","progress":"Смена · {visited}/7 · кассеты {cassette}/5","reset":"Сбросить смену","title":"Ночная смена","toast_badge":"Бейдж «{badge}» получен.","toast_cassette":"Кассета найдена ({cassette}/5).","toast_complete":"Смена закрыта — все районы пройдены!","toast_reset":"Смена сброшена.","toast_start":"Смена начата — Рокко режет клипы с трёх ночи.","toast_visit":"{name} открыт — бейдж «{badge}»."},"shift_districts":[{"cta":"Открыть","href":"/formats/","key":"formats","lore":"8 форматов 1080×1920 — клип от стрима до ленты.","name":"Бульвар форматов","no":"01"},{"cta":"Открыть","href":"/warmup/","key":"warmup","lore":"Прогрев аккаунтов 09:00–23:00, без пересечения со слотами.","name":"Радиовышка","no":"02"},{"cta":"Открыть","href":"/posting/","key":"posting","lore":"Очередь публикации, слоты и квоты площадок.","name":"Порт","no":"03"},{"cta":"Открыть","href":"/how/","key":"how","lore":"Как работает система: источник, нарезка, формат.","name":"Гараж Рокко","no":"04"},{"cta":"Открыть","href":"/demo/","key":"demo","lore":"Демо за 30 минут — ваш источник → клип.","name":"Аллея клипов","no":"05"},{"cta":"Открыть","href":"/community/","key":"community","lore":"Каналы и комьюнити.","name":"Клуб","no":"06"},{"cta":"Открыть","href":"/traffic/","key":"traffic","lore":"Перелив трафика между площадками.","name":"Берег","no":"07"}],"rocco_lines":["«Ночная смена началась. Расскажи, откуда тянешь материал — я подберу формат.»","«Половина города позади. Ещё два-три района — и смена закрыта.»","«Все семь районов пройдены. Закрываем смену — забирай трофеи и смотри демо.»"]}
+</script>
+  <script src="/asterlai-site-pages/js/shift.js" defer></script>
   <script src="/asterlai-site-pages/js/motion.js" defer></script>
   
 </body>
