@@ -44,7 +44,10 @@ body::before {
   position: fixed;
   inset: 0;
   z-index: -3;
-  background: var(--lore-bg, var(--lore-bg-sunset)) center / cover no-repeat;
+  background-image: var(--lore-bg, var(--lore-bg-sunset));
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
   opacity: 0.45;
   pointer-events: none;
 }
@@ -1179,7 +1182,8 @@ h1, h2 { letter-spacing: -0.02em; }
 .shift-modal .actions { display: flex; flex-direction: column; gap: 10px; }
 .shift-modal .btn { width: 100%; }
 
-/* VHS-кассеты на страницах */
+/* VHS-кассеты на страницах — показаны только при JS, иначе это мёртвые кнопки */
+html:not(.js) button[data-cassette] { display: none; }
 button[data-cassette] {
   position: relative; border: 0; background: rgba(255, 61, 129, 0.15);
   box-shadow: inset 0 0 0 2px var(--pink); color: var(--snow);
