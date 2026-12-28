@@ -73,35 +73,64 @@
   <main id="main">
     <div class="read-progress" role="progressbar" aria-label="Прогресс чтения" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="read-progress-bar"></span></div>
     
-<section class="phero">
+<section class="phero nf-hero">
   <div class="wrap phero-inner">
     <nav class="crumbs" aria-label="breadcrumbs"><ol><li><a href="/asterlai-site-pages/en/">Home</a></li><li aria-current="page"><span>Page not found</span></li></ol></nav>
-    <h1>Page not found</h1>
-    <p class="lead">Page not found. Return to home.</p>
-    <p class="updated">Updated: 2026-12-26</p>
+    <div class="nf-grid">
+      <div class="nf-copy">
+        <p class="eyebrow">404</p>
+        <h1>Page not found</h1>
+        <p class="lead">Page not found. Return to home.</p>
+        <p><a class="btn" href="/asterlai-site-pages/en/">Go to home</a></p>
+      </div>
+      <picture class="nf-art">
+        <source srcset="/img/mascot-idle.avif" type="image/avif">
+        <img class="nf-mascot" src="/asterlai-site-pages/img/mascot-idle.webp" alt="Asterlai mascot on the 404 page" width="512" height="512" fetchpriority="high" decoding="async">
+      </picture>
+    </div>
   </div>
 </section>
 
-<div class="wrap page-grid">
-  <article class="prose panel" data-reveal>
-    
-
-
-<p>Address is incorrect or page was removed.</p>
-
-
-
-  </article>
-  <aside class="rail">
-    <div class="rail-card panel">
-      <p class="rail-title">Показать систему на демо</p>
-      <p>Проверим ваши источники и покажем рендер вживую.</p>
-      <a class="btn btn-block" href="#zayavka">Request demo</a>
-    </div>
-  </aside>
+<div class="wrap narrow section">
+  <div class="panel nf-panel" data-reveal>
+    <p>Address is incorrect or page was removed.</p>
+    <h2 data-split>Popular sections</h2>
+    <ul class="link-list">
+      <li><a href="/asterlai-site-pages/en/formats/"><span>Formats</span></a></li><li><a href="/asterlai-site-pages/en/warmup/"><span>Warmup</span></a></li><li><a href="/asterlai-site-pages/en/posting/"><span>Publishing</span></a></li><li><a href="/asterlai-site-pages/en/how/"><span>How it works</span></a></li><li><a href="/asterlai-site-pages/en/pricing/"><span>Pricing</span></a></li><li><a href="/asterlai-site-pages/en/contacts/"><span>Contacts</span></a></li>
+      <li><a href="/asterlai-site-pages/en/faq/"><span>Frequently asked questions</span></a></li>
+    </ul>
+  </div>
 </div>
-
-
+<section class="lead-section" id="zayavka">
+  <div class="lead-inner wrap">
+    <div class="lead-copy">
+      <h2 data-split>Leave a request</h2>
+      <p>We will call back, show the system on demo and answer questions.</p>
+      <p class="hero-note">No subscriptions or cloud limits — one-time payment, sources and builds are transferred by contract.</p>
+    </div>
+    <form class="lead-form panel" data-lead-form data-endpoint="" data-msg-ok="Demo mode: request does not leave the network" data-msg-error="Не удалось отправить. Проверьте телефон." novalidate>
+      <input type="hidden" name="source" value="/en/404/">
+      <label class="field">
+        <span>Name</span>
+        <input type="text" name="name" autocomplete="name" required minlength="2">
+      </label>
+      <label class="field">
+        <span>Phone</span>
+        <input type="tel" name="phone" autocomplete="tel" inputmode="tel" required placeholder="+7 ___ ___-__-__">
+      </label>
+      <div class="honeypot" aria-hidden="true">
+        <label>Company<input type="text" name="company" tabindex="-1" autocomplete="off"></label>
+      </div>
+      <label class="consent">
+        <input type="checkbox" name="consent" required>
+        <span>I agree to personal data processing</span>
+      </label>
+      <button class="btn btn-block" type="submit">Submit</button>
+      <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+      <p class="form-demo">Demo mode: request does not leave the network</p>
+    </form>
+  </div>
+</section>
 
 
   </main>

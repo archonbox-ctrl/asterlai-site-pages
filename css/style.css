@@ -910,6 +910,8 @@ th { background: var(--panel-2); font: 700 12px var(--mono); text-transform: upp
 /* 404: заглохший Михалыч крупно рядом с кнопкой «На главную» */
 .nf-grid { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 24px; }
 .nf-hero .nf-mascot { float: none; display: block; width: auto; height: min(440px, 52vh); margin: 0; }
+.nf-art { display: block; }
+.nf-panel h2 { margin-top: 28px; }
 @media (max-width: 760px) {
   .nf-grid { grid-template-columns: minmax(0, 1fr); justify-items: start; }
   .nf-hero .nf-mascot { justify-self: center; height: 240px; }
