@@ -413,6 +413,24 @@ th { background: var(--panel-2); font: 700 12px var(--mono); text-transform: upp
 .faq-item[open] { box-shadow: inset 4px 0 0 var(--yellow); }
 .faq-answer { padding: 0 20px 6px; color: var(--muted); }
 
+/* Поиск по FAQ: без JS форма скрыта, список вопросов виден целиком. */
+.faq-search { display: none; }
+.js .faq-search { display: grid; gap: 10px; margin: 0 0 24px; padding: 18px; background: var(--panel); box-shadow: inset 0 0 0 1px var(--line); }
+.faq-search-label { font: 700 12px var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.faq-search-row { display: flex; gap: 10px; align-items: stretch; }
+.faq-search-row input { flex: 1; min-width: 0; }
+.faq-search-row .btn { flex: none; min-height: 50px; }
+.faq-search-count { margin: 0; font: 500 12px/1.4 var(--mono); color: var(--muted); }
+.faq-item[hidden] { display: none; }
+.faq-source { margin: 0 0 8px; font: 500 12px/1.4 var(--mono); }
+.faq-source a { display: inline-flex; align-items: center; min-height: 44px; }
+.faq-empty { margin: 0; padding: 18px; color: var(--muted); background: var(--panel); box-shadow: inset 0 0 0 1px var(--line); }
+.faq-empty[hidden] { display: none; }
+@media (max-width: 560px) {
+  .faq-search-row { flex-direction: column; }
+  .faq-search-row .btn { width: 100%; }
+}
+
 /* Заявка */
 .lead-section { position: relative; padding-block: clamp(64px, 8vw, 110px) 0; background: linear-gradient(180deg, transparent, var(--night-2) 40%); }
 .lead-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 72px); align-items: end; }

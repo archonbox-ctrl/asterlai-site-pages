@@ -4,7 +4,12 @@
  */
 
 // Адрес от самого скрипта: сайт может лежать в подпапке, а не в корне домена.
-const asset = (name) => new URL(`../img/${name}`, import.meta.url).href;
+// import.meta здесь недоступен: main.js подключается как обычный (не module) скрипт,
+// поэтому берём URL из currentScript — при отложенном запуске он ещё указывает на скрипт.
+const scriptSrc = (document.currentScript && document.currentScript.src)
+  || (document.querySelector('script[src$="/js/main.js"]') || {}).src
+  || location.href;
+const asset = (name) => new URL(`../img/${name}`, scriptSrc).href;
 
 function initNavigation() {
   const toggle = document.querySelector('[data-nav-toggle]');
@@ -620,12 +625,99 @@ function initReadProgress() {
   paint();
 }
 
+/**
+ * Поиск по FAQ на странице /faq/: фильтрует вопросы в реальном времени.
+ * Индекс строится один раз из textContent элементов, затем запрос и текст
+ * сравниваются по токенам: без регистра, ё→е, пунктуация как разделитель.
+ * Слова совпадают по префиксу, поэтому «подписка» находит «подписки».
+ * Без JS форма скрыта через CSS (.faq-search), список вопросов открыт целиком.
+ */
+function initFaqSearch() {
+  const form = document.querySelector('[data-faq-search]');
+  const list = document.querySelector('[data-faq-list]');
+  if (!form || !list) return;
+
+  const input = form.querySelector('[data-faq-input]');
+  const clearBtn = form.querySelector('[data-faq-clear]');
+  const counter = form.querySelector('[data-faq-count]');
+  const empty = document.querySelector('[data-faq-empty]');
+  if (!input) return;
+
+  const items = Array.from(list.querySelectorAll('[data-faq-item]'));
+  if (!items.length) return;
+
+  const template = form.dataset.faqCountTemplate || '{n} / {total}';
+
+  // Нормализуем текст: нижний регистр, ё как е, всё кроме букв и цифр — пробел.
+  const normalize = (value) => (value || '')
+    .toLowerCase()
+    .replace(/ё/g, 'е')
+    .replace(/[^a-zа-я0-9]+/g, ' ')
+    .trim();
+
+  const tokensOf = (text) => normalize(text).split(/\s+/).filter(Boolean);
+
+  const index = items.map((item) => ({ item, tokens: tokensOf(item.textContent) }));
+
+  // Совпадение по общему началу: минимум 4 общих символа и не меньше 60%
+  // длины короткого слова. Покрывает падежи без словаря и без внешних библиотек.
+  const tokenMatches = (query, text) => {
+    if (text.startsWith(query)) return true;
+    if (query.startsWith(text) && text.length >= 3) return true;
+    const max = Math.min(query.length, text.length);
+    let same = 0;
+    while (same < max && query[same] === text[same]) same += 1;
+    return same >= 4 && same >= Math.ceil(max * 0.6);
+  };
+
+  const paint = () => {
+    const queryTokens = tokensOf(input.value);
+    const active = queryTokens.length > 0;
+    let shown = 0;
+
+    index.forEach(({ item, tokens }) => {
+      const matches = !active || queryTokens.every((qt) => tokens.some((tt) => tokenMatches(qt, tt)));
+      item.hidden = !matches;
+      // Найденные ответы раскрываем, остальные сворачиваем; пустой запрос
+      // возвращает исходное свёрнутое состояние.
+      item.open = active && matches;
+      if (matches) shown += 1;
+    });
+
+    if (counter) {
+      counter.textContent = template
+        .replace('{n}', String(shown))
+        .replace('{total}', String(items.length));
+    }
+    if (empty) empty.hidden = !(active && shown === 0);
+    if (clearBtn) clearBtn.hidden = !active;
+  };
+
+  input.addEventListener('input', paint);
+  input.addEventListener('search', paint);
+  input.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && input.value !== '') {
+      input.value = '';
+      paint();
+      event.preventDefault();
+    }
+  });
+  form.addEventListener('submit', (event) => event.preventDefault());
+  form.addEventListener('reset', () => {
+    // Событие reset приходит до очистки полей, поэтому перерисовываем на следующем тике.
+    setTimeout(() => { paint(); input.focus(); }, 0);
+  });
+
+  paint();
+}
+
 initNavigation();
 initFilters();
 initPicker();
 initSectionBlocks();
 initSpin();
 initReadProgress();
+initFaqSearch();
 initLeadForm();
 initCookieConsent();
 initGoalTracking();
