@@ -792,6 +792,19 @@ function initFaqSearch() {
   paint();
 }
 
+// Service worker: офлайн-режим и кэш статики. Регистрируем только в защищённом
+// контексте (https или localhost); путь берём от каталога, где лежит main.js,
+// чтобы работать и в корне домена, и в подпапке GitHub Pages.
+function initServiceWorker() {
+  if (!('serviceWorker' in navigator)) return;
+  const secure = location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+  if (!secure) return;
+  const base = new URL('../', scriptSrc);
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register(new URL('sw.js', base).href, { scope: base.href }).catch(() => {});
+  });
+}
+
 initNavigation();
 initFilters();
 initPicker();
@@ -799,6 +812,7 @@ initSectionBlocks();
 initSpin();
 initReadProgress();
 initFaqSearch();
+initServiceWorker();
 initLeadForm();
 initCookieConsent();
 initGoalTracking();

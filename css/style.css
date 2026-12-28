@@ -912,6 +912,9 @@ th { background: var(--panel-2); font: 700 12px var(--mono); text-transform: upp
 .nf-hero .nf-mascot { float: none; display: block; width: auto; height: min(440px, 52vh); margin: 0; }
 .nf-art { display: block; }
 .nf-panel h2 { margin-top: 28px; }
+/* Офлайн-страница: кнопка повтора и переход на главную в один ряд с переносом. */
+.offline-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 0; }
+.offline-actions .btn { min-height: 48px; }
 @media (max-width: 760px) {
   .nf-grid { grid-template-columns: minmax(0, 1fr); justify-items: start; }
   .nf-hero .nf-mascot { justify-self: center; height: 240px; }

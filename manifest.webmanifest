@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "Asterlai — контент-завод для коротких видео",
+  "short_name": "Asterlai",
+  "description": "Локальный контент-завод для коротких видео: 8 форматов 1080×1920, прогрев аккаунтов, публикация, сетки и перелив трафика. Разовая оплата, без подписки и облачных лимитов.",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0e24",
+  "theme_color": "#0b0e24",
+  "icons": [
+    {
+      "src": "img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "img/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
