@@ -156,7 +156,7 @@ p { margin: 0 0 1em; }
 .menu {
   position: fixed; inset: 68px 0 0; z-index: 60; display: none; overflow-y: auto;
   padding: 20px clamp(18px, 6vw, 80px) 120px;
-  background: var(--night) radial-gradient(rgba(143, 232, 255, 0.1) 1px, transparent 1.5px) 0 0 / 6px 6px;
+  background: var(--night);
 }
 .menu.open { display: block; }
 .menu-list { list-style: none; margin: 0; padding: 0; counter-reset: m; }
@@ -192,7 +192,7 @@ p { margin: 0 0 1em; }
 .boot { display: none; }
 .boot-on .boot {
   position: fixed; inset: 0; z-index: 100; display: grid; place-content: center; justify-items: center; gap: 10px;
-  background: var(--night) radial-gradient(rgba(143, 232, 255, 0.12) 1px, transparent 1.5px) 0 0 / 6px 6px;
+  background: var(--night);
   animation: boot-out 0.45s var(--ease) 1.5s forwards;
 }
 .boot img { width: 96px; height: 96px; image-rendering: pixelated; animation: boot-spin 1.2s steps(8) infinite; }
