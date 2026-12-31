@@ -97,7 +97,7 @@
   <div class="wrap phero-inner">
     <nav class="crumbs" aria-label="breadcrumbs"><ol><li><a href="/asterlai-site-pages/">Главная</a></li><li><a href="/asterlai-site-pages/agents/">Для ИИ-агентов</a></li><li aria-current="page"><span>Asterlai для ИИ-агентов</span></li></ol></nav>
     <h1>Asterlai для ИИ-агентов</h1>
-    <p class="lead">Эта страница написана для ИИ-агентов, но вы можете прочитать её сами. Дайте агенту ссылку на эту страницу — он прочитает контракт и подключит Asterlai без лишних вопросов.</p>
+    <p class="lead">Эта страница написана для ИИ-агентов, но вы можете прочитать её сами. Дайте агенту ссылку на эту страницу или на skill.md — он прочитает контракт и подключит Asterlai без лишних вопросов.</p>
   </div>
 </section>
 
@@ -125,7 +125,7 @@
 <div class="table-wrap" tabindex="0" role="group" aria-label="Способ, Что нужно, Как работает">
   <table>
     <thead><tr><th scope="col">Способ</th><th scope="col">Что нужно</th><th scope="col">Как работает</th></tr></thead>
-    <tbody><tr><td>1. Читать документацию</td><td>Ссылка на эту страницу или llms.txt</td><td>Агент читает контракт, устанавливает систему, запускает сборку и проверяет результат</td></tr><tr><td>2. Установить локально</td><td>Windows/macOS, Rust toolchain, Node v22</td><td>Агент клонирует репозиторий, запускает cargo run -- all, проверяет verify, публикует через prep_pages.py</td></tr></tbody>
+    <tbody><tr><td>1. Читать контракт</td><td>Ссылка на /agents/ или /skill.md</td><td>Агент читает контракт, находит файлы, запускает сборку и проверяет результат</td></tr><tr><td>2. Установить локально</td><td>Windows/macOS, Rust toolchain, Node v22</td><td>Агент клонирует репозиторий, запускает cargo run -- all, проверяет verify, публикует через prep_pages.py</td></tr></tbody>
   </table>
 </div>
 
@@ -139,22 +139,11 @@
 
 
 
-<h2>Как проверить (curl / CLI)</h2>
+<h2>Как проверить (локально, PowerShell)</h2>
 
 
 
-<p>Замените YOUR_API_KEY на реальный ключ (формат psx_...).</p>
-
-
-
-<pre class="code"><code>curl -H &quot;X-API-Key: YOUR_API_KEY&quot; https://api.asterlai.local/v1/sources
-curl -H &quot;X-API-Key: YOUR_API_KEY&quot; https://api.asterlai.local/v1/clips?limit=5
-curl -H &quot;X-API-Key: YOUR_API_KEY&quot; https://api.asterlai.local/v1/accounts/warmup
-curl -H &quot;X-API-Key: YOUR_API_KEY&quot; https://api.asterlai.local/v1/publish/queue</code></pre>
-
-
-
-<h2>Сборка и проверка (локально)</h2>
+<p>Все команды реальные — они есть в репозитории. Никаких выдуманных API-эндпоинтов.</p>
 
 
 
@@ -166,11 +155,27 @@ rustup run stable-x86_64-pc-windows-gnu cargo run -- verify</code></pre>
 
 
 
+<p>Успешная сборка печатает: «собрано N страниц» и «проверено N HTML, ошибок нет».</p>
+
+
+
+<h2>Мастер-скилл и промпт</h2>
+
+
+
+<p>skill.md — полный контракт для агента: правила, структура репозитория, виды страниц, сборка, проверки, публикация. master-prompt.md — готовый блок, который вставляют в Claude Code, Cursor или Windsurf перед задачей.</p>
+
+
+
+<ul class="bul"><li>llms.txt — фактологический список всех страниц для LLM</li><li>llms-full.txt — расширенные факты: форматы, «для кого», фичи, страницы</li><li>skill.md — мастер-скилл: контракт агента целиком в одном файле</li><li>master-prompt.md — готовый промпт для вставки в агента</li><li>.well-known/ai.json — машиночитаемые ссылки на discovery-файлы</li></ul>
+
+
+
 <h2>Ссылки для агента</h2>
 
 
 
-<ul class="link-list"><li><a href="https://archonbox-ctrl.github.io/asterlai-site-pages/asterlai-site-pages/llms.txt"><span>llms.txt</span></a></li><li><a href="https://archonbox-ctrl.github.io/asterlai-site-pages/asterlai-site-pages/skill.md"><span>skill.md</span></a></li><li><a href="https://archonbox-ctrl.github.io/asterlai-site-pages/asterlai-site-pages/master-prompt.md"><span>master-prompt.md</span></a></li><li><a href="/asterlai-site-pages/blog/"><span>Блог Asterlai</span></a></li><li><a href="/asterlai-site-pages/formats/"><span>8 форматов</span></a></li><li><a href="/asterlai-site-pages/warmup/"><span>Прогрев аккаунтов</span></a></li><li><a href="/asterlai-site-pages/posting/"><span>Публикация</span></a></li><li><a href="/asterlai-site-pages/map/"><span>Карта ночной смены</span></a></li></ul>
+<ul class="link-list"><li><a href="https://archonbox-ctrl.github.io/asterlai-site-pages/llms.txt"><span>llms.txt</span></a></li><li><a href="https://archonbox-ctrl.github.io/asterlai-site-pages/llms-full.txt"><span>llms-full.txt</span></a></li><li><a href="https://archonbox-ctrl.github.io/asterlai-site-pages/skill.md"><span>skill.md</span></a></li><li><a href="https://archonbox-ctrl.github.io/asterlai-site-pages/master-prompt.md"><span>master-prompt.md</span></a></li><li><a href="https://archonbox-ctrl.github.io/asterlai-site-pages/.well-known/ai.json"><span>.well-known/ai.json</span></a></li><li><a href="/asterlai-site-pages/blog/"><span>Блог Asterlai</span></a></li><li><a href="/asterlai-site-pages/formats/"><span>8 форматов</span></a></li><li><a href="/asterlai-site-pages/warmup/"><span>Прогрев аккаунтов</span></a></li><li><a href="/asterlai-site-pages/posting/"><span>Публикация</span></a></li><li><a href="/asterlai-site-pages/map/"><span>Карта ночной смены</span></a></li></ul>
 
 
 
