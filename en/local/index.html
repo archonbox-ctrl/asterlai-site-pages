@@ -28,7 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://archonbox-ctrl.github.io/asterlai-site-pages/img/og/og-default.png">
   <meta name="twitter:image:alt" content="Local installation">
-  <meta name="theme-color" content="#140a2b">
+  <meta name="theme-color" content="#0b0e24">
   <link rel="icon" href="/asterlai-site-pages/favicon.ico" sizes="32x32 48x48">
   <link rel="icon" href="/asterlai-site-pages/favicon.svg" type="image/svg+xml" sizes="any">
   
@@ -36,7 +36,7 @@
   <link rel="apple-touch-icon" href="/asterlai-site-pages/img/icon-192.png">
   <link rel="stylesheet" href="/asterlai-site-pages/css/fonts.css">
   <link rel="stylesheet" href="/asterlai-site-pages/css/style.css">
-  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Organization","address":{"@type":"PostalAddress","addressCountry":"RU","addressLocality":"Moscow / Vietnam","streetAddress":"Moscow / Vietnam"},"areaServed":["Russia","CIS","Vietnam"],"logo":"https://archonbox-ctrl.github.io/asterlai-site-pages/img/logo.svg","name":"Asterly","sameAs":["https://t.me/+84367143174","https://wa.me/84367143174"],"telephone":"+84367143174","url":"https://archonbox-ctrl.github.io"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/asterlai-site-pages/en/","name":"Home","position":1},{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/asterlai-site-pages/en/local/","name":"Local installation","position":2}]}]</script>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Organization","address":{"@type":"PostalAddress","addressCountry":"RU","addressLocality":"Moscow / Vietnam","streetAddress":"Moscow / Vietnam"},"areaServed":["Russia","CIS","Vietnam"],"logo":"https://archonbox-ctrl.github.io/asterlai-site-pages/img/logo.svg","name":"Asterly","sameAs":["https://t.me/+84367143174","https://wa.me/84367143174"],"telephone":"+84367143174","url":"https://archonbox-ctrl.github.io/asterlai-site-pages/"},{"@context":"https://schema.org","@id":"https://archonbox-ctrl.github.io/asterlai-site-pages/en/local/#faq","@type":"FAQPage","inLanguage":"en-US","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"No. Source files, transcripts and 1080×1920 renders stay locally on your own Windows or macOS machine."},"name":"Are my source videos uploaded to a third-party cloud?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes. Contract handover includes the source code, Windows installer, macOS DMG build and launch documentation."},"name":"Do you transfer source code along with the installers?"}],"url":"https://archonbox-ctrl.github.io/asterlai-site-pages/en/local/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/asterlai-site-pages/en/","name":"Home","position":1},{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/asterlai-site-pages/en/local/","name":"Local installation","position":2}]}]</script>
   <script>(function(d){d.classList.add('js')})(document.documentElement)</script>
   
 </head>
@@ -106,7 +106,7 @@
     <nav class="crumbs" aria-label="breadcrumbs"><ol><li><a href="/asterlai-site-pages/en/">Home</a></li><li aria-current="page"><span>Local installation</span></li></ol></nav>
     <h1>Local installation</h1>
     <p class="lead">Install on Windows or macOS, no cloud, no monthly fees for tokens.</p>
-    <p class="updated">Updated: 2026-12-26</p>
+    <p class="updated">Updated: 2027-01-02</p>
   </div>
 </section>
 
@@ -121,7 +121,7 @@
 
 
 
-<ul class="bul"><li>Windows 10/11 or macOS</li><li>FFmpeg (libx264, CPU)</li><li>faster-whisper + ctranslate2</li><li>PyInstaller, Inno Setup (Windows)</li><li>PyInstaller, GitHub Actions + DMG (macOS)</li></ul>
+<ul class="bul"><li>Windows 10/11 or macOS (Apple Silicon or Intel)</li><li>FFmpeg (libx264, CPU) bundled with the build</li><li>faster-whisper + ctranslate2 for local transcription</li><li>PyInstaller, Inno Setup (Windows installer)</li><li>PyInstaller, GitHub Actions + DMG (macOS build)</li></ul>
 
 
 
@@ -129,11 +129,15 @@
 
 
 
-<ul class="bul"><li>System sources</li><li>Builds for Windows and macOS</li><li>Launch documentation</li></ul>
+<ul class="bul"><li>System and worker source code</li><li>Ready builds for Windows and macOS</li><li>Installation and launch documentation</li><li>Perpetual license for 999 USD as one payment with no limits on projects or minutes</li></ul>
 
 
 
-<p class="note">Transfer by contract in stages. One-time payment.</p>
+<p class="note">Transfer by contract in stages. One-time 999 USD payment, no subscription and no cloud limits.</p>
+
+
+
+<ul class="link-list"><li><a href="/asterlai-site-pages/en/requirements/"><span>System requirements</span></a></li><li><a href="/asterlai-site-pages/en/vs-saas/"><span>Asterly vs cloud services</span></a></li><li><a href="/asterlai-site-pages/en/pricing/"><span>Pricing and transfer stages</span></a></li></ul>
 
 
 
@@ -147,7 +151,22 @@
   </aside>
 </div>
 
-
+<div class="wrap narrow section">
+<section class="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title" data-split>Questions and answers</h2>
+  
+  <details class="faq-item">
+    <summary>Are my source videos uploaded to a third-party cloud?</summary>
+    <div class="faq-answer"><p>No. Source files, transcripts and 1080×1920 renders stay locally on your own Windows or macOS machine.</p></div>
+  </details>
+  
+  <details class="faq-item">
+    <summary>Do you transfer source code along with the installers?</summary>
+    <div class="faq-answer"><p>Yes. Contract handover includes the source code, Windows installer, macOS DMG build and launch documentation.</p></div>
+  </details>
+  
+</section>
+</div>
 
 
   </main>
@@ -248,7 +267,7 @@
   </footer>
 
   <nav class="sticky-cta" data-sticky aria-label="Demo">
-    <a class="btn btn-ghost" href="/asterlai-site-pages/en/contacts/#zayavka">Request</a>
+    <a class="btn btn-ghost" href="https://t.me/+84367143174" target="_blank" rel="noopener noreferrer">Telegram</a>
     <a class="btn" href="/asterlai-site-pages/en/contacts/#zayavka">Demo</a>
   </nav>
 

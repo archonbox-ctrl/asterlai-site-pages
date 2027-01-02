@@ -28,7 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://archonbox-ctrl.github.io/asterlai-site-pages/img/og/og-default.png">
   <meta name="twitter:image:alt" content="How the system works">
-  <meta name="theme-color" content="#140a2b">
+  <meta name="theme-color" content="#0b0e24">
   <link rel="icon" href="/asterlai-site-pages/favicon.ico" sizes="32x32 48x48">
   <link rel="icon" href="/asterlai-site-pages/favicon.svg" type="image/svg+xml" sizes="any">
   
@@ -36,7 +36,7 @@
   <link rel="apple-touch-icon" href="/asterlai-site-pages/img/icon-192.png">
   <link rel="stylesheet" href="/asterlai-site-pages/css/fonts.css">
   <link rel="stylesheet" href="/asterlai-site-pages/css/style.css">
-  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Organization","address":{"@type":"PostalAddress","addressCountry":"RU","addressLocality":"Moscow / Vietnam","streetAddress":"Moscow / Vietnam"},"areaServed":["Russia","CIS","Vietnam"],"logo":"https://archonbox-ctrl.github.io/asterlai-site-pages/img/logo.svg","name":"Asterly","sameAs":["https://t.me/+84367143174","https://wa.me/84367143174"],"telephone":"+84367143174","url":"https://archonbox-ctrl.github.io"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/asterlai-site-pages/en/","name":"Home","position":1},{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/asterlai-site-pages/en/how/","name":"How the system works","position":2}]}]</script>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Organization","address":{"@type":"PostalAddress","addressCountry":"RU","addressLocality":"Moscow / Vietnam","streetAddress":"Moscow / Vietnam"},"areaServed":["Russia","CIS","Vietnam"],"logo":"https://archonbox-ctrl.github.io/asterlai-site-pages/img/logo.svg","name":"Asterly","sameAs":["https://t.me/+84367143174","https://wa.me/84367143174"],"telephone":"+84367143174","url":"https://archonbox-ctrl.github.io/asterlai-site-pages/"},{"@context":"https://schema.org","@id":"https://archonbox-ctrl.github.io/asterlai-site-pages/en/how/#faq","@type":"FAQPage","inLanguage":"en-US","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"No. Speech transcription, moment scoring and 1080×1920 rendering run locally on your machine; internet is only used for publishing."},"name":"Is internet required during cutting and rendering?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"It depends on source density — in practice one stream yields up to 15 ready vertical clips without manual scrubbing of every segment."},"name":"How many clips can be built from one stream?"}],"url":"https://archonbox-ctrl.github.io/asterlai-site-pages/en/how/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/asterlai-site-pages/en/","name":"Home","position":1},{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/asterlai-site-pages/en/how/","name":"How the system works","position":2}]}]</script>
   <script>(function(d){d.classList.add('js')})(document.documentElement)</script>
   
 </head>
@@ -106,7 +106,7 @@
     <nav class="crumbs" aria-label="breadcrumbs"><ol><li><a href="/asterlai-site-pages/en/">Home</a></li><li aria-current="page"><span>How the system works</span></li></ol></nav>
     <h1>How the system works</h1>
     <p class="lead">From source to publishing in five steps.</p>
-    <p class="updated">Updated: 2026-12-26</p>
+    <p class="updated">Updated: 2027-01-02</p>
   </div>
 </section>
 
@@ -121,11 +121,27 @@
     
 
 
-<ol class="steps"><li>Source: stream, VOD, link or local folder</li><li>Cutting: moment detection, transcript, render 1080×1920</li><li>Format: choose one of 8</li><li>Account warmup</li><li>Publishing: browser or cloud Android</li></ol>
+<h2>Five pipeline steps</h2>
 
 
 
-<p class="note">Duplicate check, emergency stop and autonomous mode enabled by default.</p>
+<ol class="steps"><li>Source: stream, VOD, URL or local folder of video files</li><li>Cutting: faster-whisper transcript, PySceneDetect scene changes and audio peaks</li><li>Format: assemble one of 8 vertical 1080×1920 templates with FFmpeg</li><li>Account warmup inside the 09:00–23:00 window without overlapping posting slots</li><li>Publishing to YouTube Shorts, TikTok, Instagram Reels and VK Clips via browser or cloud Android</li></ol>
+
+
+
+<h2>Controls and license</h2>
+
+
+
+<p>Cutting and rendering run locally on Windows or macOS; internet is only required for publishing. The license is 999 USD as one payment — perpetual and with no volume limits.</p>
+
+
+
+<p class="note">Duplicate check, emergency stop on errors and autonomous mode are enabled by default.</p>
+
+
+
+<ul class="link-list"><li><a href="/asterlai-site-pages/en/formats/"><span>8 production formats</span></a></li><li><a href="/asterlai-site-pages/en/warmup/"><span>Account warmup</span></a></li><li><a href="/asterlai-site-pages/en/posting/"><span>Publishing queue</span></a></li><li><a href="/asterlai-site-pages/en/pricing/"><span>Pricing and transfer stages</span></a></li></ul>
 
 
 
@@ -139,7 +155,22 @@
   </aside>
 </div>
 
-
+<div class="wrap narrow section">
+<section class="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title" data-split>Questions and answers</h2>
+  
+  <details class="faq-item">
+    <summary>Is internet required during cutting and rendering?</summary>
+    <div class="faq-answer"><p>No. Speech transcription, moment scoring and 1080×1920 rendering run locally on your machine; internet is only used for publishing.</p></div>
+  </details>
+  
+  <details class="faq-item">
+    <summary>How many clips can be built from one stream?</summary>
+    <div class="faq-answer"><p>It depends on source density — in practice one stream yields up to 15 ready vertical clips without manual scrubbing of every segment.</p></div>
+  </details>
+  
+</section>
+</div>
 
 
   </main>
@@ -240,7 +271,7 @@
   </footer>
 
   <nav class="sticky-cta" data-sticky aria-label="Demo">
-    <a class="btn btn-ghost" href="/asterlai-site-pages/en/contacts/#zayavka">Request</a>
+    <a class="btn btn-ghost" href="https://t.me/+84367143174" target="_blank" rel="noopener noreferrer">Telegram</a>
     <a class="btn" href="/asterlai-site-pages/en/contacts/#zayavka">Demo</a>
   </nav>
 

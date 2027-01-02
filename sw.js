@@ -7,7 +7,7 @@
  *  - навигация: сеть приоритетна, при обрыве — кэш страницы или офлайн-заглушка;
  *  - статика (css/js/img/fonts): cache-first с фоновым обновлением.
  */
-const VERSION = 'v2';
+const VERSION = 'v3';
 const CACHE = 'asterlai-pwa-' + VERSION;
 const SCOPE = new URL('./', self.location.href).href;
 // Путь scope без хоста: по нему определяем язык офлайн-заглушки и в корне,

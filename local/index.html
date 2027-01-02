@@ -28,7 +28,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://archonbox-ctrl.github.io/asterlai-site-pages/img/og/og-default.png">
   <meta name="twitter:image:alt" content="Локальная установка">
-  <meta name="theme-color" content="#140a2b">
+  <meta name="theme-color" content="#0b0e24">
   <link rel="icon" href="/asterlai-site-pages/favicon.ico" sizes="32x32 48x48">
   <link rel="icon" href="/asterlai-site-pages/favicon.svg" type="image/svg+xml" sizes="any">
   
@@ -36,7 +36,7 @@
   <link rel="apple-touch-icon" href="/asterlai-site-pages/img/icon-192.png">
   <link rel="stylesheet" href="/asterlai-site-pages/css/fonts.css">
   <link rel="stylesheet" href="/asterlai-site-pages/css/style.css">
-  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Organization","address":{"@type":"PostalAddress","addressCountry":"RU","addressLocality":"Москва / Вьетнам","streetAddress":"Москва / Вьетнам"},"areaServed":["Россия","СНГ","Вьетнам"],"logo":"https://archonbox-ctrl.github.io/asterlai-site-pages/img/logo.svg","name":"Asterly","sameAs":["https://t.me/+84367143174","https://wa.me/84367143174"],"telephone":"+84367143174","url":"https://archonbox-ctrl.github.io"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/asterlai-site-pages/","name":"Главная","position":1},{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/asterlai-site-pages/local/","name":"Локальная установка","position":2}]}]</script>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Organization","address":{"@type":"PostalAddress","addressCountry":"RU","addressLocality":"Москва / Вьетнам","streetAddress":"Москва / Вьетнам"},"areaServed":["Россия","СНГ","Вьетнам"],"logo":"https://archonbox-ctrl.github.io/asterlai-site-pages/img/logo.svg","name":"Asterly","sameAs":["https://t.me/+84367143174","https://wa.me/84367143174"],"telephone":"+84367143174","url":"https://archonbox-ctrl.github.io/asterlai-site-pages/"},{"@context":"https://schema.org","@id":"https://archonbox-ctrl.github.io/asterlai-site-pages/local/#faq","@type":"FAQPage","inLanguage":"ru-RU","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Нет. Все исходные файлы, транскрипты и рендер 1080×1920 обрабатываются локально на вашем компьютере."},"name":"Уходят ли мои исходники видео в стороннее облако?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Да. После приёмки по договору передаются исходный код, установщик Windows, DMG для macOS и документация запуска."},"name":"Передаются ли исходники вместе со сборками?"}],"url":"https://archonbox-ctrl.github.io/asterlai-site-pages/local/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/asterlai-site-pages/","name":"Главная","position":1},{"@type":"ListItem","item":"https://archonbox-ctrl.github.io/asterlai-site-pages/local/","name":"Локальная установка","position":2}]}]</script>
   <script>(function(d){d.classList.add('js')})(document.documentElement)</script>
   
 </head>
@@ -106,7 +106,7 @@
     <nav class="crumbs" aria-label="breadcrumbs"><ol><li><a href="/asterlai-site-pages/">Главная</a></li><li aria-current="page"><span>Локальная установка</span></li></ol></nav>
     <h1>Локальная установка</h1>
     <p class="lead">Установка на Windows или macOS, без облака и без ежемесячных платежей за токены.</p>
-    <p class="updated">Обновлено: 2026-12-26</p>
+    <p class="updated">Обновлено: 2027-01-02</p>
   </div>
 </section>
 
@@ -121,7 +121,7 @@
 
 
 
-<ul class="bul"><li>Windows 10/11 или macOS</li><li>FFmpeg (libx264, CPU)</li><li>faster-whisper + ctranslate2</li><li>PyInstaller, Inno Setup (Windows)</li><li>PyInstaller, GitHub Actions + DMG (macOS)</li></ul>
+<ul class="bul"><li>Windows 10/11 или macOS (Apple Silicon или Intel)</li><li>FFmpeg (libx264, CPU) входит в сборку</li><li>faster-whisper + ctranslate2 для локального транскрипта</li><li>PyInstaller, Inno Setup (установщик Windows)</li><li>PyInstaller, GitHub Actions + DMG (сборка macOS)</li></ul>
 
 
 
@@ -129,11 +129,15 @@
 
 
 
-<ul class="bul"><li>Исходники системы</li><li>Сборки под Windows и macOS</li><li>Документация по запуску</li></ul>
+<ul class="bul"><li>Исходники системы и воркеров</li><li>Готовые сборки под Windows и macOS</li><li>Документацию по установке и запуску</li><li>Бессрочную лицензию за 999 $ одним платежом без ограничений по проектам и минутам</li></ul>
 
 
 
-<p class="note">Передача по договору в этапах. Разовая оплата.</p>
+<p class="note">Передача по договору в этапах. Разовая оплата 999 $, без подписки и облачных лимитов.</p>
+
+
+
+<ul class="link-list"><li><a href="/asterlai-site-pages/requirements/"><span>Требования к компьютеру</span></a></li><li><a href="/asterlai-site-pages/vs-saas/"><span>Asterly против облачных сервисов</span></a></li><li><a href="/asterlai-site-pages/pricing/"><span>Цена и этапы передачи</span></a></li></ul>
 
 
 
@@ -147,7 +151,22 @@
   </aside>
 </div>
 
-
+<div class="wrap narrow section">
+<section class="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title" data-split>Вопросы и ответы</h2>
+  
+  <details class="faq-item">
+    <summary>Уходят ли мои исходники видео в стороннее облако?</summary>
+    <div class="faq-answer"><p>Нет. Все исходные файлы, транскрипты и рендер 1080×1920 обрабатываются локально на вашем компьютере.</p></div>
+  </details>
+  
+  <details class="faq-item">
+    <summary>Передаются ли исходники вместе со сборками?</summary>
+    <div class="faq-answer"><p>Да. После приёмки по договору передаются исходный код, установщик Windows, DMG для macOS и документация запуска.</p></div>
+  </details>
+  
+</section>
+</div>
 
 
   </main>
@@ -248,7 +267,7 @@
   </footer>
 
   <nav class="sticky-cta" data-sticky aria-label="Демо">
-    <a class="btn btn-ghost" href="/asterlai-site-pages/contacts/#zayavka">Заявка</a>
+    <a class="btn btn-ghost" href="https://t.me/+84367143174" target="_blank" rel="noopener noreferrer">Telegram</a>
     <a class="btn" href="/asterlai-site-pages/contacts/#zayavka">Демо</a>
   </nav>
 

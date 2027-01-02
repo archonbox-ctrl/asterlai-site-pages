@@ -1011,8 +1011,9 @@ th { background: var(--panel-2); font: 700 12px var(--mono); text-transform: upp
   .head-langs .lang { min-width: 44px; min-height: 44px; padding: 0 4px; }
   /* Кнопка меню: квадрат 44×44 */
   .menu-btn { min-width: 44px; justify-content: center; }
-  /* Хлебные крошки: ссылки с высотой тач-таргета */
-  .crumbs a { display: inline-flex; align-items: center; min-height: 44px; }
+  /* Хлебные крошки и ссылки источников FAQ: тач-таргет не меньше 44×44 */
+  .crumbs a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; padding-inline: 6px; }
+  .faq-source a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
   .crumbs ol { gap: 0; }
 /* Футер: ссылки до 44px по высоте */
   .foot-list a { min-height: 44px; min-width: 44px; display: inline-flex; align-items: center; padding: 6px 0; }
@@ -1310,6 +1311,6 @@ button[data-cassette].found { background: rgba(63, 240, 216, 0.12); box-shadow: 
   .grid-3, .section-grid { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 900px), (pointer: coarse) {
-  .shift-link, .shift-close-btn, .shift-reset { min-height: 44px; }
+  .shift-link, .shift-close-btn, .shift-reset { min-height: 44px; min-width: 44px; justify-content: center; }
   button[data-cassette] { min-height: 44px; }
 }

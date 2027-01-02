@@ -2,6 +2,9 @@
 
 > Контент-завод для коротких видео
 
+Base URL: https://archonbox-ctrl.github.io/asterlai-site-pages/
+Language: ru
+
 ## Facts
 
 - 8 вертикальных форматов 1080x1920: стримы, кружки, бизнес-ролики, бизнес-интервью, сериалы, пересъёмка, GTA, обычные ролики.
@@ -70,14 +73,12 @@ Shorts в круге, фон-залипалка. Стиль для gaming-кан
 Фичи: Круг + залипалка фон, Субтитры, Gaming стиль, Все платформы
 Страница: https://archonbox-ctrl.github.io/asterlai-site-pages/formats/gta-6/
 
-## Build
+## Agent files
 
-```powershell
-Set-Location 'C:\Users\laslo\Desktop\asterlai-site'
-$env:Path = 'C:\Users\laslo\.cargo\mingw64\mingw64\bin;' + $env:Path
-$env:CARGO_TARGET_DIR = 'C:\Temp\tp-target'
-rustup run stable-x86_64-pc-windows-gnu cargo run -- all
-```
+- llms.txt (RU): https://archonbox-ctrl.github.io/asterlai-site-pages/llms.txt
+- llms.txt (EN): https://archonbox-ctrl.github.io/asterlai-site-pages/en/llms.txt
+- skill.md: https://archonbox-ctrl.github.io/asterlai-site-pages/skill.md
+- sitemap.xml: https://archonbox-ctrl.github.io/asterlai-site-pages/sitemap.xml
 
 ## Стрим → 8 форматов коротких видео. Локально, без подписки
 

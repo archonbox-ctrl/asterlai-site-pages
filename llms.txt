@@ -2,7 +2,7 @@
 
 > Контент-завод для коротких видео
 
-Base URL: https://archonbox-ctrl.github.io
+Base URL: https://archonbox-ctrl.github.io/asterlai-site-pages/
 Language: ru
 
 ## Facts
@@ -70,11 +70,9 @@ Language: ru
 - [Asterly против облачных сервисов](https://archonbox-ctrl.github.io/asterlai-site-pages/vs-saas/)
 - [Прогрев аккаунтов](https://archonbox-ctrl.github.io/asterlai-site-pages/warmup/)
 
-## Build
+## Файлы для агентов
 
-```powershell
-Set-Location 'C:\Users\laslo\Desktop\asterlai-site'
-$env:Path = 'C:\Users\laslo\.cargo\mingw64\mingw64\bin;' + $env:Path
-$env:CARGO_TARGET_DIR = 'C:\Temp\tp-target'
-rustup run stable-x86_64-pc-windows-gnu cargo run -- all
-```
+- [skill.md](https://archonbox-ctrl.github.io/asterlai-site-pages/skill.md) — правила цитирования для ИИ-агентов
+- [llms-full.txt](https://archonbox-ctrl.github.io/asterlai-site-pages/llms-full.txt) — расширенная база фактов по всем страницам
+- [Страница для агентов](https://archonbox-ctrl.github.io/asterlai-site-pages/agents/) — подключение и проверка
+- [Карта сайта](https://archonbox-ctrl.github.io/asterlai-site-pages/sitemap.xml)
