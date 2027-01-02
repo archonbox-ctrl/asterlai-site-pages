@@ -11,7 +11,7 @@ Language: en
 - License: 999 USD, one payment, perpetual, with no limits on projects, clips or text volume. No subscription, no minute/token limits.
 - Local on Windows/macOS. No cloud. Internet only for publishing.
 - Account warmup, posting queue, channel grids/community/traffic flow.
-- Mascot: Rokko, night editor (Port-Asteria, 2003).
+- Mascot: Rocco, night editor (Port Asteria, 2003).
 - Contacts: Telegram https://t.me/+84367143174, WhatsApp https://wa.me/84367143174, phone +84367143174.
 
 ## Formats
@@ -43,7 +43,7 @@ Language: en
 - [Subtitles and transcript: counting speech](https://archonbox-ctrl.github.io/asterlai-site-pages/en/blog/subtitles-transcript/)
 - [Ready business with Asterly](https://archonbox-ctrl.github.io/asterlai-site-pages/en/business/)
 - [Career with Asterly](https://archonbox-ctrl.github.io/asterlai-site-pages/en/career/)
-- [Community (EN)](https://archonbox-ctrl.github.io/asterlai-site-pages/en/community/)
+- [Community](https://archonbox-ctrl.github.io/asterlai-site-pages/en/community/)
 - [Contacts](https://archonbox-ctrl.github.io/asterlai-site-pages/en/contacts/)
 - [How the demo goes](https://archonbox-ctrl.github.io/asterlai-site-pages/en/demo/)
 - [Frequently asked questions](https://archonbox-ctrl.github.io/asterlai-site-pages/en/faq/)
@@ -60,13 +60,13 @@ Language: en
 - [How the system works](https://archonbox-ctrl.github.io/asterlai-site-pages/en/how/)
 - [Local installation](https://archonbox-ctrl.github.io/asterlai-site-pages/en/local/)
 - [Night shift map](https://archonbox-ctrl.github.io/asterlai-site-pages/en/map/)
-- [Channel grid (EN)](https://archonbox-ctrl.github.io/asterlai-site-pages/en/networks/)
+- [Channel grid](https://archonbox-ctrl.github.io/asterlai-site-pages/en/networks/)
 - [Partners and collaborations](https://archonbox-ctrl.github.io/asterlai-site-pages/en/partners/)
 - [Publishing](https://archonbox-ctrl.github.io/asterlai-site-pages/en/posting/)
 - [Price and transfer stages](https://archonbox-ctrl.github.io/asterlai-site-pages/en/pricing/)
 - [Privacy policy](https://archonbox-ctrl.github.io/asterlai-site-pages/en/privacy/)
 - [System requirements](https://archonbox-ctrl.github.io/asterlai-site-pages/en/requirements/)
-- [Traffic redirection (EN)](https://archonbox-ctrl.github.io/asterlai-site-pages/en/traffic/)
+- [Traffic redirection](https://archonbox-ctrl.github.io/asterlai-site-pages/en/traffic/)
 - [Asterly vs cloud services](https://archonbox-ctrl.github.io/asterlai-site-pages/en/vs-saas/)
 - [Account warmup](https://archonbox-ctrl.github.io/asterlai-site-pages/en/warmup/)
 
