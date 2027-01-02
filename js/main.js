@@ -6,6 +6,7 @@
 // Адрес от самого скрипта: сайт может лежать в подпапке, а не в корне домена.
 // import.meta здесь недоступен: main.js подключается как обычный (не module) скрипт,
 // поэтому берём URL из currentScript — при отложенном запуске он ещё указывает на скрипт.
+(function () {
 const scriptSrc = (document.currentScript && document.currentScript.src)
   || (document.querySelector('script[src$="/js/main.js"]') || {}).src
   || location.href;
@@ -817,7 +818,5 @@ initLeadForm();
 initCookieConsent();
 initGoalTracking();
 initQuiz();
-initLenis();
-initCounters();
 initTilt();
-initMagnetic();
+})();

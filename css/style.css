@@ -1,4 +1,4 @@
-/* Asterlai: ночной Порт-Астерия в духе GTA 6 / PS2 low-poly. */
+/* Asterly: ночной Порт-Астерия в духе GTA 6 / PS2 low-poly. */
 :root {
   --night: #140a2b;
   --night-2: #1c0f3d;
@@ -564,6 +564,9 @@ th { background: var(--panel-2); font: 700 12px var(--mono); text-transform: upp
 .contact-grid dt { font: 500 12px var(--mono); text-transform: uppercase; color: var(--yellow); margin-bottom: 8px; }
 .contact-grid dd { margin: 0; font: 700 16px/1.4 var(--display); overflow-wrap: anywhere; }
 .contact-grid a { color: var(--snow); }
+.contact-grid a.btn:not(.btn-ghost) { color: var(--ink); }
+.contact-direct .contact-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-bottom: 16px; }
+.lead-direct { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
 
 /* Квиз */
 .quiz { margin-bottom: 40px; }
@@ -665,7 +668,7 @@ th { background: var(--panel-2); font: 700 12px var(--mono); text-transform: upp
   .body-tabs { grid-template-columns: 1fr 1fr; }
   .rules-road { gap: 10px; }
   .rules-road li { padding: 16px; }
-  .spec, .filters, .contact-grid, .foot-grid { grid-template-columns: minmax(0, 1fr); }
+  .spec, .filters, .contact-grid, .contact-direct .contact-grid, .foot-grid { grid-template-columns: minmax(0, 1fr); }
   .counter { text-align: left; }
   .sticky-cta { position: fixed; inset: auto 0 0; z-index: 55; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 8px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: rgba(11, 14, 36, 0.96); box-shadow: 0 -1px 0 var(--line); transition: translate 0.3s var(--ease); }
   .sticky-cta.is-off { translate: 0 110%; }

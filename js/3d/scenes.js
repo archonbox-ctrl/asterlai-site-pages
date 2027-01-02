@@ -1,4 +1,4 @@
-// Сцены Asterlai: закатный бульвар на первом экране и маршрут «от исходника
+// Сцены Asterly: закатный бульвар на первом экране и маршрут «от исходника
 // до публикации» по скроллу. Всё в духе PS2: низкополигональные пальмы,
 // неоновая вывеска «ASTERLAI VIDEO», плавающие кадры клипов.
 import { THREE, C, createView, dragSpin, reducedMotion, small, box, lambert, basic, ps2, canvasTexture, glow, rng } from './core.js';

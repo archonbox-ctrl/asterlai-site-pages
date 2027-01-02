@@ -1,4 +1,4 @@
-# Asterlai
+# Asterly
 
 > Content factory for short vertical video
 
@@ -8,10 +8,11 @@ Language: en
 ## Facts
 
 - 8 vertical video formats (1080x1920) for Shorts, TikTok, Reels, VK Clips.
-- One-time payment, lifetime access. No subscription, no minute/token limits.
+- License: 999 USD, one payment, perpetual, with no limits on projects, clips or text volume. No subscription, no minute/token limits.
 - Local on Windows/macOS. No cloud. Internet only for publishing.
 - Account warmup, posting queue, channel grids/community/traffic flow.
 - Mascot: Rokko, night editor (Port-Asteria, 2003).
+- Contacts: Telegram https://t.me/+84367143174, WhatsApp https://wa.me/84367143174, phone +84367143174.
 
 ## Formats
 
@@ -27,7 +28,8 @@ Language: en
 ## Pages
 
 - [Stream → 8 short formats 1080×1920. Locally, no subscription](https://archonbox-ctrl.github.io/asterlai-site-pages/en/)
-- [Asterlai for AI agents](https://archonbox-ctrl.github.io/asterlai-site-pages/en/agents/)
+- [Asterly for AI agents](https://archonbox-ctrl.github.io/asterlai-site-pages/en/agents/)
+- [Who Asterly fits](https://archonbox-ctrl.github.io/asterlai-site-pages/en/audiences/)
 - [Blog](https://archonbox-ctrl.github.io/asterlai-site-pages/en/blog/)
 - [Account warmup 09:00–23:00](https://archonbox-ctrl.github.io/asterlai-site-pages/en/blog/account-warmup/)
 - [1080×1920: composition and safe zones](https://archonbox-ctrl.github.io/asterlai-site-pages/en/blog/composition-1080x1920/)
@@ -39,7 +41,8 @@ Language: en
 - [How this site is built: SSG, tests, verifiability](https://archonbox-ctrl.github.io/asterlai-site-pages/en/blog/site-stack/)
 - [Where moments in a stream come from](https://archonbox-ctrl.github.io/asterlai-site-pages/en/blog/stream-cutting-basics/)
 - [Subtitles and transcript: counting speech](https://archonbox-ctrl.github.io/asterlai-site-pages/en/blog/subtitles-transcript/)
-- [Career with Asterlai](https://archonbox-ctrl.github.io/asterlai-site-pages/en/career/)
+- [Ready business with Asterly](https://archonbox-ctrl.github.io/asterlai-site-pages/en/business/)
+- [Career with Asterly](https://archonbox-ctrl.github.io/asterlai-site-pages/en/career/)
 - [Community (EN)](https://archonbox-ctrl.github.io/asterlai-site-pages/en/community/)
 - [Contacts](https://archonbox-ctrl.github.io/asterlai-site-pages/en/contacts/)
 - [How the demo goes](https://archonbox-ctrl.github.io/asterlai-site-pages/en/demo/)
@@ -53,16 +56,18 @@ Language: en
 - [Series](https://archonbox-ctrl.github.io/asterlai-site-pages/en/formats/series/)
 - [Social circles](https://archonbox-ctrl.github.io/asterlai-site-pages/en/formats/social-circles/)
 - [Streams](https://archonbox-ctrl.github.io/asterlai-site-pages/en/formats/stream-webcam-gameplay/)
+- [Asterly franchise](https://archonbox-ctrl.github.io/asterlai-site-pages/en/franchise/)
 - [How the system works](https://archonbox-ctrl.github.io/asterlai-site-pages/en/how/)
 - [Local installation](https://archonbox-ctrl.github.io/asterlai-site-pages/en/local/)
 - [Night shift map](https://archonbox-ctrl.github.io/asterlai-site-pages/en/map/)
 - [Channel grid (EN)](https://archonbox-ctrl.github.io/asterlai-site-pages/en/networks/)
+- [Partners and collaborations](https://archonbox-ctrl.github.io/asterlai-site-pages/en/partners/)
 - [Publishing](https://archonbox-ctrl.github.io/asterlai-site-pages/en/posting/)
 - [Price and transfer stages](https://archonbox-ctrl.github.io/asterlai-site-pages/en/pricing/)
 - [Privacy policy](https://archonbox-ctrl.github.io/asterlai-site-pages/en/privacy/)
 - [System requirements](https://archonbox-ctrl.github.io/asterlai-site-pages/en/requirements/)
 - [Traffic redirection (EN)](https://archonbox-ctrl.github.io/asterlai-site-pages/en/traffic/)
-- [Asterlai vs cloud services](https://archonbox-ctrl.github.io/asterlai-site-pages/en/vs-saas/)
+- [Asterly vs cloud services](https://archonbox-ctrl.github.io/asterlai-site-pages/en/vs-saas/)
 - [Account warmup](https://archonbox-ctrl.github.io/asterlai-site-pages/en/warmup/)
 
 ## Build

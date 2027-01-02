@@ -1,4 +1,4 @@
-/* Asterlai motion: reveal, ticker, parallax, counters, magnetic buttons, sticky header. */
+/* Asterly motion: reveal, ticker, parallax, counters, magnetic buttons, sticky header. */
 const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 

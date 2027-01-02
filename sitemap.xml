@@ -13,6 +13,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archonbox-ctrl.github.io/asterlai-site-pages/agents/"/>
   </url>
   <url>
+    <loc>https://archonbox-ctrl.github.io/asterlai-site-pages/audiences/</loc>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://archonbox-ctrl.github.io/asterlai-site-pages/audiences/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://archonbox-ctrl.github.io/asterlai-site-pages/en/audiences/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archonbox-ctrl.github.io/asterlai-site-pages/audiences/"/>
+  </url>
+  <url>
     <loc>https://archonbox-ctrl.github.io/asterlai-site-pages/blog/</loc>
     <xhtml:link rel="alternate" hreflang="ru-RU" href="https://archonbox-ctrl.github.io/asterlai-site-pages/blog/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://archonbox-ctrl.github.io/asterlai-site-pages/en/blog/"/>
@@ -77,6 +83,12 @@
     <xhtml:link rel="alternate" hreflang="ru-RU" href="https://archonbox-ctrl.github.io/asterlai-site-pages/blog/subtitles-transcript/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://archonbox-ctrl.github.io/asterlai-site-pages/en/blog/subtitles-transcript/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archonbox-ctrl.github.io/asterlai-site-pages/blog/subtitles-transcript/"/>
+  </url>
+  <url>
+    <loc>https://archonbox-ctrl.github.io/asterlai-site-pages/business/</loc>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://archonbox-ctrl.github.io/asterlai-site-pages/business/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://archonbox-ctrl.github.io/asterlai-site-pages/en/business/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archonbox-ctrl.github.io/asterlai-site-pages/business/"/>
   </url>
   <url>
     <loc>https://archonbox-ctrl.github.io/asterlai-site-pages/career/</loc>
@@ -163,6 +175,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archonbox-ctrl.github.io/asterlai-site-pages/formats/stream-webcam-gameplay/"/>
   </url>
   <url>
+    <loc>https://archonbox-ctrl.github.io/asterlai-site-pages/franchise/</loc>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://archonbox-ctrl.github.io/asterlai-site-pages/franchise/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://archonbox-ctrl.github.io/asterlai-site-pages/en/franchise/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archonbox-ctrl.github.io/asterlai-site-pages/franchise/"/>
+  </url>
+  <url>
     <loc>https://archonbox-ctrl.github.io/asterlai-site-pages/how/</loc>
     <xhtml:link rel="alternate" hreflang="ru-RU" href="https://archonbox-ctrl.github.io/asterlai-site-pages/how/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://archonbox-ctrl.github.io/asterlai-site-pages/en/how/"/>
@@ -185,6 +203,12 @@
     <xhtml:link rel="alternate" hreflang="ru-RU" href="https://archonbox-ctrl.github.io/asterlai-site-pages/networks/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://archonbox-ctrl.github.io/asterlai-site-pages/en/networks/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archonbox-ctrl.github.io/asterlai-site-pages/networks/"/>
+  </url>
+  <url>
+    <loc>https://archonbox-ctrl.github.io/asterlai-site-pages/partners/</loc>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://archonbox-ctrl.github.io/asterlai-site-pages/partners/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://archonbox-ctrl.github.io/asterlai-site-pages/en/partners/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archonbox-ctrl.github.io/asterlai-site-pages/partners/"/>
   </url>
   <url>
     <loc>https://archonbox-ctrl.github.io/asterlai-site-pages/posting/</loc>
@@ -239,6 +263,12 @@
     <xhtml:link rel="alternate" hreflang="ru-RU" href="https://archonbox-ctrl.github.io/asterlai-site-pages/agents/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://archonbox-ctrl.github.io/asterlai-site-pages/en/agents/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archonbox-ctrl.github.io/asterlai-site-pages/agents/"/>
+  </url>
+  <url>
+    <loc>https://archonbox-ctrl.github.io/asterlai-site-pages/en/audiences/</loc>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://archonbox-ctrl.github.io/asterlai-site-pages/audiences/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://archonbox-ctrl.github.io/asterlai-site-pages/en/audiences/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archonbox-ctrl.github.io/asterlai-site-pages/audiences/"/>
   </url>
   <url>
     <loc>https://archonbox-ctrl.github.io/asterlai-site-pages/en/blog/</loc>
@@ -305,6 +335,12 @@
     <xhtml:link rel="alternate" hreflang="ru-RU" href="https://archonbox-ctrl.github.io/asterlai-site-pages/blog/subtitles-transcript/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://archonbox-ctrl.github.io/asterlai-site-pages/en/blog/subtitles-transcript/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archonbox-ctrl.github.io/asterlai-site-pages/blog/subtitles-transcript/"/>
+  </url>
+  <url>
+    <loc>https://archonbox-ctrl.github.io/asterlai-site-pages/en/business/</loc>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://archonbox-ctrl.github.io/asterlai-site-pages/business/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://archonbox-ctrl.github.io/asterlai-site-pages/en/business/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archonbox-ctrl.github.io/asterlai-site-pages/business/"/>
   </url>
   <url>
     <loc>https://archonbox-ctrl.github.io/asterlai-site-pages/en/career/</loc>
@@ -391,6 +427,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archonbox-ctrl.github.io/asterlai-site-pages/formats/stream-webcam-gameplay/"/>
   </url>
   <url>
+    <loc>https://archonbox-ctrl.github.io/asterlai-site-pages/en/franchise/</loc>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://archonbox-ctrl.github.io/asterlai-site-pages/franchise/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://archonbox-ctrl.github.io/asterlai-site-pages/en/franchise/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archonbox-ctrl.github.io/asterlai-site-pages/franchise/"/>
+  </url>
+  <url>
     <loc>https://archonbox-ctrl.github.io/asterlai-site-pages/en/how/</loc>
     <xhtml:link rel="alternate" hreflang="ru-RU" href="https://archonbox-ctrl.github.io/asterlai-site-pages/how/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://archonbox-ctrl.github.io/asterlai-site-pages/en/how/"/>
@@ -413,6 +455,12 @@
     <xhtml:link rel="alternate" hreflang="ru-RU" href="https://archonbox-ctrl.github.io/asterlai-site-pages/networks/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://archonbox-ctrl.github.io/asterlai-site-pages/en/networks/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://archonbox-ctrl.github.io/asterlai-site-pages/networks/"/>
+  </url>
+  <url>
+    <loc>https://archonbox-ctrl.github.io/asterlai-site-pages/en/partners/</loc>
+    <xhtml:link rel="alternate" hreflang="ru-RU" href="https://archonbox-ctrl.github.io/asterlai-site-pages/partners/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://archonbox-ctrl.github.io/asterlai-site-pages/en/partners/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archonbox-ctrl.github.io/asterlai-site-pages/partners/"/>
   </url>
   <url>
     <loc>https://archonbox-ctrl.github.io/asterlai-site-pages/en/posting/</loc>
